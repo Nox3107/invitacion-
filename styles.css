@@ -1,0 +1,132 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: 'Georgia', serif;
+    color: #5d4037;
+    overflow: hidden;
+}
+
+.pagina {
+    width: 100vw;
+    height: 100vh;
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.fondo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+
+.contenido-portada,
+.contenido-info {
+    position: relative;
+    z-index: 2;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.7);
+    border-radius: 15px;
+    margin: 20px;
+    max-width: 90%; /* Asegura que el contenido se ajuste en móviles */
+}
+
+#iniciar-video {
+    padding: 15px 30px;
+    font-size: 1.2em;
+    cursor: pointer;
+    border: 2px solid #5d4037;
+    background-color: #fce4ec;
+    color: #5d4037;
+    border-radius: 50px;
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+#iniciar-video:hover {
+    transform: scale(1.1);
+    background-color: #f8bbd0;
+}
+
+#contenedor-video {
+    background-color: #000;
+}
+
+.video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.botones-info {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column; /* Apila los botones en columnas para móviles */
+    align-items: center;
+}
+
+.boton-interactivo {
+    display: block;
+    width: 80%; /* Hace los botones más anchos para ser más fáciles de tocar */
+    padding: 10px 20px;
+    margin: 5px;
+    border: 2px solid #5d4037;
+    background-color: #fce4ec;
+    color: #5d4037;
+    text-decoration: none;
+    border-radius: 50px;
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+.boton-interactivo:hover {
+    transform: scale(1.05); /* Escala un poco menos en móviles para evitar problemas */
+    background-color: #f8bbd0;
+}
+
+/* Estilos de la ventana emergente (modal) */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 3;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.4);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+}
+
+.modal-contenido {
+    background-color: #fefefe;
+    margin: 15% auto;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 80%;
+    border-radius: 15px;
+    position: relative;
+    color: #5d4037;
+}
+
+.cerrar-modal {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.cerrar-modal:hover,
+.cerrar-modal:focus {
+    color: #000;
+    text-decoration: none;
+    cursor: pointer;
+}

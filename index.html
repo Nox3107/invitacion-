@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invitación al Baile de Cenicienta</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div id="pagina1" class="pagina">
+        <img id="imagen-fondo-1" src="2.jpg" alt="Fondo de la invitación 1" class="fondo">
+        <div class="contenido-portada">
+            <h1>¡Te Invito A Mis XV Años!</h1>
+            <button id="iniciar-video">Pulsar para Continuar</button>
+        </div>
+    </div>
+
+    <div id="contenedor-video" class="pagina" style="display: none;">
+        <video id="video-transicion" class="video" playsinline>
+            <source src="intro.mp4.mp4" type="video/mp4">
+            Tu navegador no soporta el formato de video.
+        </video>
+    </div>
+
+    <div id="pagina2" class="pagina" style="display: none;">
+        <img id="imagen-fondo-2" src="1 (3).jpg" alt="Fondo de la invitación 2" class="fondo">
+        <div class="contenido-info">
+            <h2>La Celebración</h2>
+            <p>Acompáñanos en este día mágico para celebrar a nuestra princesa.</p>
+            <p><strong>Fecha:</strong> [09-27-2025]</p>
+            <p><strong>Hora:</strong> [8:00 PM]</p>
+            <p><strong>Lugar:</strong> [Salon de fiestas Santa Barbara]</p>
+            <div class="botones-info">
+                <a href="https://maps.app.goo.gl/hNXqj7jb3ZsUzQEc8?g_st=atm]" target="_blank" class="boton-interactivo">Ver Ubicación</a>
+                <a href="#" id="boton-vestimenta" class="boton-interactivo">Código de Vestimenta</a>
+               <a href="https://wa.me/qr/QRCODL2NQ5MTC1" target="_blank" class="boton-interactivo">Confirmar Asistencia</a>
+            </div>
+            
+            <div id="modal-vestimenta" class="modal">
+                <div class="modal-contenido">
+                    <span class="cerrar-modal">&times;</span>
+                    <h3>Código de Vestimenta</h3>
+                    <p>El código de vestimenta para la fiesta es semi formal **Reservar el rosado para la Quinceañera**.</p>
+                    <p>¡Esperamos verte esta noche mágica!</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
